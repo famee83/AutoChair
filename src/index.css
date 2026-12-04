@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1f2937;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #dfe4ea;
+}
+
+canvas {
+  outline: none;
+  touch-action: none;
+}
+
+input[type="range"] {
+  accent-color: #2f7bff;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-thumb {
+  background: #b5bdc9;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #98a2b1;
+}
